@@ -1,0 +1,1591 @@
+/*--------------------------------------------------------------
+# General
+--------------------------------------------------------------*/
+body {
+  background: #fff;
+  color: #666666;
+  font-family: "Open Sans", sans-serif;
+}
+
+a {
+  color: #03C4EB;
+  transition: 0.5s;
+}
+
+a:hover, a:active, a:focus {
+  color: #03c5ec;
+  outline: none;
+  text-decoration: none;
+}
+
+p {
+  padding: 0;
+  margin: 0 0 30px 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  margin: 0 0 20px 0;
+  padding: 0;
+}
+
+/* Prelaoder */
+#preloader {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  background: #fff url("../img/preloader.svg") no-repeat center center;
+}
+
+/* Back to top button */
+.back-to-top {
+  position: fixed;
+  display: none;
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  padding: 6px 12px 9px 12px;
+  font-size: 16px;
+  border-radius: 2px;
+  right: 15px;
+  bottom: 15px;
+  transition: background 0.5s;
+}
+
+@media (max-width: 768px) {
+  .back-to-top {
+    bottom: 15px;
+  }
+}
+
+.back-to-top:focus {
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  outline: none;
+}
+
+.back-to-top:hover {
+  background: #03C4EB;
+  color: #fff;
+}
+
+/*--------------------------------------------------------------
+# Welcome
+--------------------------------------------------------------*/
+#hero {
+  display: table;
+  width: 100%;
+  height: 100vh;
+  background: url(../img/chip.jpg) top center fixed;
+  background-size: cover;
+}
+
+#hero .hero-logo {
+  margin: 20px;
+}
+
+#hero .hero-logo img {
+  max-width: 100%;
+}
+
+#hero .hero-container {
+  background: rgba(0, 0, 0, 0.8);
+  display: table-cell;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  vertical-align: middle;
+}
+
+#hero h1 {
+  margin: 30px 0 10px 0;
+  font-weight: 700;
+  line-height: 48px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  #hero h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+}
+
+#hero h2 {
+  color: #999;
+  margin-bottom: 50px;
+}
+
+@media (max-width: 768px) {
+  #hero h2 {
+    font-size: 24px;
+    line-height: 26px;
+    margin-bottom: 30px;
+  }
+  #hero h2 .rotating {
+    display: block;
+  }
+}
+
+#hero .rotating > .animated {
+  display: inline-block;
+}
+
+#hero .actions a {
+  font-family: "Raleway", sans-serif;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 1px;
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 2px;
+  transition: 0.5s;
+  margin: 10px;
+}
+
+#hero .btn-get-started {
+  background: #03C4EB;
+  border: 2px solid #03C4EB;
+  color: #fff;
+}
+
+#hero .btn-get-started:hover {
+  background: none;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+#hero .btn-services {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+#hero .btn-services:hover {
+  background: #03C4EB;
+  border: 2px solid #03C4EB;
+}
+
+/*--------------------------------------------------------------
+# Header
+--------------------------------------------------------------*/
+#header {
+  background: #111;
+  padding: 20px 0;
+  height: 90px;
+}
+
+#header #logo {
+  float: left;
+}
+
+#header #logo h1 {
+  font-size: 36px;
+  margin: 0;
+  padding: 6px 0;
+  line-height: 1;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+#header #logo h1 a, #header #logo h1 a:hover {
+  color: #fff;
+}
+
+#header #logo img {
+  padding: 0;
+  margin: 0;
+  max-height: 50px;
+}
+
+@media (max-width: 768px) {
+  #header {
+    height: 80px;
+  }
+  #header #logo h1 {
+    font-size: 26px;
+  }
+  #header #logo img {
+    max-height: 40px;
+  }
+}
+
+.is-sticky #header {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+/*--------------------------------------------------------------
+# Navigation Menu
+--------------------------------------------------------------*/
+/* Nav Menu Essentials */
+.nav-menu, .nav-menu * {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-menu ul {
+  position: absolute;
+  display: none;
+  top: 100%;
+  left: 0;
+  z-index: 99;
+}
+
+.nav-menu li {
+  position: relative;
+  white-space: nowrap;
+}
+
+.nav-menu > li {
+  float: left;
+}
+
+.nav-menu li:hover > ul,
+.nav-menu li.sfHover > ul {
+  display: block;
+}
+
+.nav-menu ul ul {
+  top: 0;
+  left: 100%;
+}
+
+.nav-menu ul li {
+  min-width: 180px;
+}
+
+/* Nav Menu Arrows */
+.sf-arrows .sf-with-ul {
+  padding-right: 30px;
+}
+
+.sf-arrows .sf-with-ul:after {
+  content: "\f107";
+  position: absolute;
+  right: 15px;
+  font-family: FontAwesome;
+  font-style: normal;
+  font-weight: normal;
+}
+
+.sf-arrows ul .sf-with-ul:after {
+  content: "\f105";
+}
+
+/* Nav Meu Container */
+#nav-menu-container {
+  float: right;
+  margin: 5px 0;
+}
+
+@media (max-width: 1000px) {
+  #nav-menu-container {
+    display: none;
+  }
+}
+
+/* Nav Meu Styling */
+.nav-menu a {
+  padding: 10px 15px;
+  text-decoration: none;
+  display: inline-block;
+  color: #3AFED4;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 200;
+  font-size: 10px;
+  outline: none;
+}
+
+.nav-menu a:hover, .nav-menu li:hover > a, .nav-menu .menu-active > a {
+  color: #03C4EB;
+}
+
+.nav-menu ul {
+  margin: 4px 0 0 15px;
+  box-shadow: 0px 0px 1px 1px rgba(0, 0, 0, 0.08);
+}
+
+.nav-menu ul li {
+  background: #fff;
+  border-top: 1px solid #f4f4f4;
+}
+
+.nav-menu ul li:first-child {
+  border-top: 0;
+}
+
+.nav-menu ul li:hover {
+  background: #f6f6f6;
+}
+
+.nav-menu ul li a {
+  color: #333;
+}
+
+.nav-menu ul ul {
+  margin: 0;
+}
+
+/* Mobile Nav Toggle */
+#mobile-nav-toggle {
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: 999;
+  margin: 20px 20px 0 0;
+  border: 0;
+  background: none;
+  font-size: 24px;
+  display: none;
+  transition: all 0.4s;
+  outline: none;
+}
+
+#mobile-nav-toggle i {
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  #mobile-nav-toggle {
+    display: inline;
+  }
+}
+
+/* Mobile Nav Styling */
+#mobile-nav {
+  position: fixed;
+  top: 0;
+  padding-top: 18px;
+  bottom: 0;
+  z-index: 998;
+  background: rgba(0, 0, 0, 0.9);
+  left: -260px;
+  width: 260px;
+  overflow-y: auto;
+  transition: 0.4s;
+}
+
+#mobile-nav ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+#mobile-nav ul li {
+  position: relative;
+}
+
+#mobile-nav ul li a {
+  color: #fff;
+  font-size: 16px;
+  overflow: hidden;
+  padding: 10px 22px 10px 15px;
+  position: relative;
+  text-decoration: none;
+  width: 100%;
+  display: block;
+  outline: none;
+}
+
+#mobile-nav ul li a:hover {
+  color: #fff;
+}
+
+#mobile-nav ul li li {
+  padding-left: 30px;
+}
+
+#mobile-nav ul .menu-has-children i {
+  position: absolute;
+  right: 0;
+  z-index: 99;
+  padding: 15px;
+  cursor: pointer;
+  color: #fff;
+}
+
+#mobile-nav ul .menu-has-children i.fa-chevron-up {
+  color: #03C4EB;
+}
+
+#mobile-nav ul .menu-item-active {
+  color: #03C4EB;
+}
+
+#mobile-body-overly {
+  width: 100%;
+  height: 100%;
+  z-index: 997;
+  top: 0;
+  left: 0;
+  position: fixed;
+  background: rgba(0, 0, 0, 0.6);
+  display: none;
+}
+
+/* Mobile Nav body classes */
+body.mobile-nav-active {
+  overflow: hidden;
+}
+
+body.mobile-nav-active #mobile-nav {
+  left: 0;
+}
+
+body.mobile-nav-active #mobile-nav-toggle {
+  color: #fff;
+}
+
+/*--------------------------------------------------------------
+# Sections
+--------------------------------------------------------------*/
+/* Sections Common
+--------------------------------*/
+.section-title {
+  font-size: 32px;
+  color: #111;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 700;
+}
+.section-title2 {
+  font-size: 25px;
+  color: #111;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 700;
+}
+
+.section-description {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-descriptionXD {
+  font-size: 32px;
+  color: #111;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title-divider {
+  width: 50px;
+  height: 3px;
+  background: #03C4EB;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+.section-title-dividerXD {
+  width: 50px;
+  height: 3px;
+  background: #03C4EB;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+.section-title2 {
+  font-size: 32px;
+  color: #111;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Get Started Section
+--------------------------------*/
+#about {
+  background: #fff;
+  padding: 80px 0;
+}
+
+#about .about-container {
+  background: url(../img/Fisioterapia.png) left top no-repeat;
+}
+
+#about .about-content {
+  background: #fff;
+}
+
+#about .about-title {
+  color: #333;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+#about .about-text {
+  line-height: 26px;
+}
+
+#about .about-text:last-child {
+  margin-bottom: 0; /*0*/
+}
+
+/* Get Started Section HOMBRO
+--------------------------------*/
+#about .about-containerTWO {
+  background: url(../img/hombro2.jpg) left top no-repeat;
+}
+/* Get Started Section BRAZO
+--------------------------------*/
+#about .about-containerBRAZO {
+  background: url(../img/brazo2.jpg) left top no-repeat;
+}
+/* Get Started Section CODO
+--------------------------------*/
+#about .about-containerCODO {
+  background: url(../img/codo2.jpg) left top no-repeat;
+}
+/* Get Started Section ANTEBRAZO
+--------------------------------*/
+#about .about-containerANTEBRAZO {
+  background: url(../img/antebrazo2.jpg) left top no-repeat;
+}
+/* Get Started Section ANTEBRAZO
+--------------------------------*/
+#about .about-containerMUNECA {
+  background: url(../img/muñeca2.jpg) left top no-repeat;
+}
+/* Get Started Section ANTEBRAZO
+--------------------------------*/
+#about .about-containerMANOS {
+  background: url(../img/mano2.jpg) left top no-repeat;
+}
+/* Get Started Section ANTEBRAZO
+--------------------------------*/
+#about .about-containerDEDO {
+  background: url(../img/dedo2.jpg) left top no-repeat;
+}
+
+/*Exclusivo de ejercicios paciente*/
+#aboutXD {
+  background: #fff;
+  padding: 80px 0;
+  text-align: center;
+}
+
+#aboutXD .about-containerXD {
+  background: url(../img/estiramientohombro.jpg) left top no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#aboutXD .about-contentXD {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+   max-width: 600px; /* Ajusta el valor según tus necesidades */
+  margin: 0 auto;
+}
+
+#aboutXD .about-contentXD .row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+#aboutXD .about-titleXD {
+  color: #333;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+#aboutXD .about-textXD {
+  line-height: 26px;
+}
+
+#aboutXD .about-textXD:last-child {
+  margin: 0; /*0*/
+}
+
+/*exclusivo de ejerciciospac*/
+#aboutDX {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  background: #fff;
+}
+
+#aboutDX .about-containerDX {
+  text-align: center;
+  max-width: 600px;
+  padding: 20px;
+  margin: 0 auto;
+}
+
+#aboutDX .about-contentDX {
+  background: #fff;
+}
+
+#aboutDX .about-contentDX .row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50%;
+}
+
+#aboutDX .about-titleDX {
+  color: #333;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+#aboutDX .about-textDX {
+  line-height: 26px;
+}
+
+#aboutDX .about-textDX:last-child {
+  margin: 0; /*0*/
+}
+#aboutDX .rowDX {
+  justify-content: center; /* Centrar horizontalmente los elementos en la fila */
+}
+#aboutDX .about-contentDX img {
+   max-width: 100%;
+  height: auto;
+}
+#aboutDX .about-contentDX label {
+  display: block;
+  margin-top: 20px;
+}
+#aboutDX .containerDX {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 15px;
+}
+/* Services Section
+--------------------------------*/
+#services {
+  background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url("../img/468739.jpg") fixed center center;
+  background-size: cover;
+  padding: 80px 0 60px 0;
+}
+
+#services .service-item {
+  margin-bottom: 20px;
+}
+
+#services .service-icon {
+  float: left;
+  background: #03C4EB;
+  padding: 16px;
+  border-radius: 50%;
+  transition: 0.5s;
+  border: 1px solid #03C4EB;
+}
+
+#services .service-icon i {
+  color: #fff;
+  font-size: 24px;
+}
+
+#services .service-item:hover .service-icon {
+  background: #fff;
+}
+
+#services .service-item:hover .service-icon i {
+  color: #03C4EB;
+}
+
+#services .service-title {
+  margin-left: 80px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+#services .service-title a {
+  color: #111;
+}
+
+#services .service-description {
+  margin-left: 80px;
+  line-height: 24px;
+}
+
+/* Subscribe Section
+--------------------------------*/
+#subscribe {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../img/entornovirtual.jpg) fixed center center;
+  background-size: cover;
+  padding: 80px 0;
+}
+
+#subscribe .subscribe-title {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+#subscribe .subscribe-text {
+  color: #fff;
+}
+
+#subscribe .subscribe-btn-container {
+  text-align: center;
+  padding-top: 20px;
+}
+
+#subscribe .subscribe-btn {
+  font-family: "Raleway", sans-serif;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 1px;
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 2px;
+  transition: 0.5s;
+  margin: 10px;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+#subscribe .subscribe-btn:hover {
+  background: #03C4EB;
+  border: 2px solid #03C4EB;
+}
+
+/* boton exlclusivo interfazper
+--------------------------------*/
+#subscribeXD {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../img/9146.jpg) fixed center center;
+  background-size: cover;
+  padding: 30px 0;
+}
+
+#subscribeXD .subscribe-titleXD {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+#subscribeXD .subscribe-textXD {
+  color: #fff;
+}
+
+#subscribeXD .button-containerXD {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+#subscribeXD .subscribe-btn-containerXD {
+  text-align: center;
+  padding-top: 20px;
+}
+
+#subscribeXD .subscribe-btnXD {
+  font-family: "Raleway", sans-serif;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 1px;
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 2px;
+  transition: 0.5s;
+  margin: 10px;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+#subscribeXD .subscribe-btnXD:hover {
+  background: #03C4EB;
+  border: 2px solid #03C4EB;
+}
+
+
+/*Exclusivo de pacientes registrados*/
+
+
+.table-no-spacing td,
+  .table-no-spacing th {
+    padding: 0;
+  }
+
+   .table-striped .odd-row {
+    background-color: #f9f9f9;
+  }
+
+  .table-no-spacing tr {
+    background-color: #f9f9f9; /* Color de fondo para todas las filas */
+  }
+
+.table-heading {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.table-header {
+  color: white;
+  background-color: #333;
+  text-align: center;
+
+
+}
+
+#subscribepac {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../img/468739.jpg) fixed center center;
+  background-size: cover;
+  padding: 30px 0;
+}
+
+#subscribepac .subscribe-titlepac {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+#subscribepac .subscribe-textpac {
+  color: #fff;
+}
+
+#subscribepac .button-containerpac {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+#subscribepac .subscribe-btn-containerpac {
+  text-align: center;
+  padding-top: 20px;
+}
+
+#subscribepac .subscribe-btnpac {
+  font-family: "Raleway", sans-serif;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 1px;
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 2px;
+  transition: 0.5s;
+  margin: 10px;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+#subscribepac .subscribe-btnpac:hover {
+  background: #03C4EB;
+  border: 2px solid #03C4EB;
+}
+
+/* Portfolio Section
+--------------------------------*/
+#portfolio {
+  background: #fff;
+  padding: 80px 0;
+}
+
+#portfolio .portfolio-item {
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  height: 260px;
+  width: 100%;
+  display: table;
+  overflow: hidden;
+  margin-bottom: 30px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6); /*este codigo sirve para agregar sombras a la entidad*/
+}
+
+#portfolio .portfolio-item .details {
+  height: 260px;
+  background: #fff;
+  display: table-cell;
+  vertical-align: middle;
+  opacity: 0;
+  transition: 0.3s;
+  text-align: center;
+}
+
+#portfolio .portfolio-item .details h4 {
+  font-size: 16px;
+  transition: opacity 0.3s, -webkit-transform 0.3s;
+  transition: transform 0.3s, opacity 0.3s;
+  transition: transform 0.3s, opacity 0.3s, -webkit-transform 0.3s;
+  -webkit-transform: translate3d(0, -15px, 0);
+  transform: translate3d(0, -15px, 0);
+  font-weight: 700;
+  color: #333333;
+}
+
+#portfolio .portfolio-item .details span {
+  display: block;
+  color: #666666;
+  font-size: 13px;
+  transition: opacity 0.3s, -webkit-transform 0.3s;
+  transition: transform 0.3s, opacity 0.3s;
+  transition: transform 0.3s, opacity 0.3s, -webkit-transform 0.3s;
+  -webkit-transform: translate3d(0, 15px, 0);
+  transform: translate3d(0, 15px, 0);
+}
+
+#portfolio .portfolio-item:hover { /*dentro de este contenedor esta el codigo para agregar zoom a elementos*/
+  transform: scale(1.05);
+}
+
+#portfolio .portfolio-item:hover .details {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+#portfolio .portfolio-item:hover .details h4 {
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+}
+
+#portfolio .portfolio-item:hover .details span {
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+}
+
+/* exclusivo de interfazpac
+--------------------------------*/
+#portfolioXD {
+  background: #fff;
+  padding: 80px 0;
+  display: flex; /* Agregado para utilizar flexbox */
+  justify-content: center; /* Centrar horizontalmente los elementos */
+  align-items: center; /* Centrar verticalmente los elementos */
+}
+
+#portfolioXD .rowXD {
+  justify-content: center; /* Centrar horizontalmente los elementos en la fila */
+}
+
+#portfolioXD .col-md-3XD {
+  display: flex; /* Agregado para utilizar flexbox */
+  justify-content: center; /* Centrar horizontalmente el contenido */
+}
+
+#portfolioXD .portfolio-itemXD {
+  background-position: center center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+  height: 200px;
+  width: 100%;
+  display: table;
+  align-items: center;
+  overflow: hidden;
+  margin-bottom: 30px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+   max-width: 445px; /* Establece un tamaño máximo según tus necesidades */
+}
+
+#portfolioXD .portfolio-itemXD .details {
+  height: 260px;
+  background: #fff;
+  display: table-cell;
+  vertical-align: middle;
+  opacity: 0;
+  transition: 0.3s;
+  text-align: center;
+}
+#portfolioXD .portfolio-itemXD .details h4 {
+  font-size: 16px;
+  transition: opacity 0.3s, -webkit-transform 0.3s;
+  transition: transform 0.3s, opacity 0.3s;
+  transition: transform 0.3s, opacity 0.3s, -webkit-transform 0.3s;
+  -webkit-transform: translate3d(0, -15px, 0);
+  transform: translate3d(0, -15px, 0);
+  font-weight: 700;
+  color: #333333;
+}
+
+#portfolioXD .portfolio-itemXD .details span {
+  display: block;
+  color: #666666;
+  font-size: 13px;
+  transition: opacity 0.3s, -webkit-transform 0.3s;
+  transition: transform 0.3s, opacity 0.3s;
+  transition: transform 0.3s, opacity 0.3s, -webkit-transform 0.3s;
+  -webkit-transform: translate3d(0, 15px, 0);
+  transform: translate3d(0, 15px, 0);
+}
+
+#portfolioXD .portfolio-itemXD:hover { /*dentro de este contenedor esta el codigo para agregar zoom a elementos*/
+  transform: scale(1.05);
+}
+
+#portfolioXD .portfolio-itemXD:hover .details {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+#portfolioXD .portfolio-itemXD:hover .details h4 {
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+}
+
+#portfolioXD .portfolio-itemXD:hover .details span {
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+}
+
+/* Estilo del recuadro */
+      #recuadro {
+        width: 80%; /* Ancho del recuadro */
+        margin: 0 auto; /* Centrar horizontalmente */
+        border: 1px solid black; /* Borde negro de 1px */
+        padding: 10px; /* Espacio interior de 10px */
+      }
+      
+      /* Estilo del título */
+      #titulo {
+        font-size: 20px; /* Tamaño de fuente de 20px */
+        font-weight: bold; /* Negrita */
+        text-align: center; /* Centrar texto */
+        margin-bottom: 10px; /* Espacio inferior de 10px */
+      }
+
+/* Testimonials Section
+--------------------------------*/
+#testimonials {
+  background: #f6f6f6;
+  padding: 80px 0;
+}
+
+#testimonials .profile {
+  text-align: center;
+}
+
+#testimonials .profile .pic {
+  border-radius: 50%;
+  border: 6px solid #fff;
+  margin-bottom: 15px;
+  overflow: hidden;
+  height: 260px;
+  width: 260px;
+}
+
+#testimonials .profile .pic img {
+  max-width: 100%;
+}
+
+#testimonials .profile h4 {
+  font-weight: 700;
+  color: #03C4EB;
+  margin-bottom: 5px;
+}
+
+#testimonials .profile span {
+  color: #333333;
+}
+
+#testimonials .quote {
+  position: relative;
+  background: #fff;
+  padding: 60px;
+  margin-top: 40px;
+  font-size: 16px;
+  font-style: italic;
+  border-radius: 5px;
+}
+
+#testimonials .quote b {
+  display: inline-block;
+  font-size: 22px;
+  left: -9px;
+  position: relative;
+  top: -8px;
+}
+
+#testimonials .quote small {
+  display: inline-block;
+  right: -9px;
+  position: relative;
+  top: 4px;
+}
+
+/* Team Section
+--------------------------------*/
+#team {
+  background: #fff;
+  padding: 80px 0 60px 0;
+}
+
+#team .member {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#team .member .pic {
+  margin-bottom: 15px;
+  overflow: hidden;
+  height: 260px;
+}
+
+#team .member .pic img {
+  max-width: 100%;
+}
+
+#team .member h4 {
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+#team .member span {
+  font-style: italic;
+  display: block;
+  font-size: 13px;
+}
+
+#team .member .social {
+  margin-top: 15px;
+}
+
+#team .member .social a {
+  color: #b3b3b3;
+}
+
+#team .member .social a:hover {
+  color: #03C4EB;
+}
+
+#team .member .social i {
+  font-size: 18px;
+  margin: 0 2px;
+}
+
+/* Contact Section
+--------------------------------*/
+#contact {
+  background: #BDBDBD;
+  padding: 80px 0;
+}
+
+#contact .info {
+  color: #333333;
+}
+
+#contact .info i {
+  font-size: 32px;
+  color: #03C4EB;
+  float: left;
+}
+
+#contact .info p {
+  padding: 0 0 10px 50px;
+  line-height: 24px;
+}
+
+#contact .form #sendmessage {
+  color: #03C4EB;
+  border: 1px solid #03C4EB;
+  display: none;
+  text-align: center;
+  padding: 15px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+#contact .form #errormessage {
+  color: red;
+  display: none;
+  border: 1px solid red;
+  text-align: center;
+  padding: 15px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+#contact .form #sendmessage.show, #contact .form #errormessage.show, #contact .form .show {
+  display: block;
+}
+
+#contact .form .validation {
+  color: red;
+  display: none;
+  margin: 0 0 20px;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+#contact .form input, #contact .form textarea {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#contact .form button[type="submit"] {
+  background: #03C4EB;
+  border: 0;
+  padding: 10px 24px;
+  color: #fff;
+  transition: 0.4s;
+}
+
+#contact .form button[type="submit"]:hover {
+  background: #25d8fc;
+}
+
+#login-box {
+    border: 20px solid transparent;
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 15%;
+    margin-bottom: 15%;
+    background: #00000080;
+    padding: 50px 50px;
+    font-weight: 600;
+}
+
+#login-box h1 {
+    color: white;
+}
+
+#login-box .form .item input {
+    width: 400px; /* Establecer el ancho apropiado */
+    border: 0; /* Primero cancele el borde, para que pueda modificar el ancho del borde inferior debajo */
+    border-bottom: 5px solid white; /* Modificar el límite inferior para mostrar el efecto de línea horizontal */
+    font-size: 18px; /* Aumentar el tamaño de fuente de forma adecuada */
+    background: #ffffff00; /* Establecer el cuadro de entrada en transparente */
+    color: white; /* El color del texto anterior se establece en blanco, pero el color del marcador de posición debe establecerse por separado */
+    padding: 5px 10px; /* Para que el contenido del marcador de posición no se muestre en la cuadrícula superior, aumente el borde interno */
+    }
+
+    #login-box .form .item i {
+    color: white;
+    font-size: 18px;
+}
+
+#login-box button {
+    border: 0; /* Cancelar borde del botón */
+    width: 150px; /* Establecer la longitud y el ancho apropiados del botón */
+    height: 30px;
+    margin-top: 18px; /* Establezca el ancho apropiado del marco exterior superior y aumente la distancia desde el cuadro de contraseña superior */
+    font-size: 18px; /* Modificar el tamaño del texto del botón */
+    color: white; /* Modificar el color del texto en el botón */
+    border-radius: 25px; /* Establecer los bordes izquierdo y derecho del botón en arcos */
+    background: -webkit-linear-gradient(orange, pink);
+    background: -moz-linear-gradient(orange, pink);
+    background: -o-linear-gradient(orange, pink);
+    background: linear-gradient(orange, pink);
+}
+
+/*Exclusivo de formulario asignacion*/
+
+#login-boxXD {
+    border: 20px solid transparent;
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 15%;
+    margin-bottom: 15%;
+    background: #00000080;
+    padding: 50px 50px;
+    font-weight: 600;
+}
+
+#login-boxXD h1 {
+    color: white;
+}
+
+#login-boxXD .formXD .itemXD {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#login-boxXD .formXD .itemXD label {
+  color: white;
+  margin-bottom: 10px;
+}
+
+#login-boxXD .formXD .itemXD input {
+  width: 50%;
+  border: 0;
+  border-bottom: 5px solid white;
+  font-size: 18px;
+  background: #ffffff00;
+  color: white;
+  padding: 5px 10px;
+}
+
+
+    #login-boxXD .formXD .itemXD i {
+  color: white;
+  font-size: 18px;
+}
+
+#login-boxXD button {
+    border: 0; /* Cancelar borde del botón */
+    width: 150px; /* Establecer la longitud y el ancho apropiados del botón */
+    height: 30px;
+    margin-top: 18px; /* Establezca el ancho apropiado del marco exterior superior y aumente la distancia desde el cuadro de contraseña superior */
+    font-size: 18px; /* Modificar el tamaño del texto del botón */
+    color: white; /* Modificar el color del texto en el botón */
+    border-radius: 25px; /* Establecer los bordes izquierdo y derecho del botón en arcos */
+    background: -webkit-linear-gradient(orange, pink);
+    background: -moz-linear-gradient(orange, pink);
+    background: -o-linear-gradient(orange, pink);
+    background: linear-gradient(orange, pink);
+}
+
+.styled-textarea {
+  width: 400px; /* Establecer el ancho apropiado */
+    border: 0; /* Primero cancele el borde, para que pueda modificar el ancho del borde inferior debajo */
+    border-bottom: 5px solid white; /* Modificar el límite inferior para mostrar el efecto de línea horizontal */
+    font-size: 18px; /* Aumentar el tamaño de fuente de forma adecuada */
+    background: #ffffff00; /* Establecer el cuadro de entrada en transparente */
+    color: white; /* El color del texto anterior se establece en blanco, pero el color del marcador de posición debe establecerse por separado */
+    padding: 5px 10px; /* Para que el contenido del marcador de posición no se muestre en la cuadrícula superior, aumente el borde interno */
+    }
+
+    /* Estilos adicionales para los pacientes registrados */
+.pacientes-registrados {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.paciente {
+  margin-bottom: 10px;
+}
+
+.paciente label {
+  margin-left: 10px;
+}
+
+/*Exclusivo de cambio contraseña*/
+
+#login-boxCC {
+    border: 20px solid transparent;
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 15%;
+    margin-bottom: 15%;
+    background: #00000080;
+    padding: 50px 50px;
+    font-weight: 600;
+}
+
+#login-boxCC h1 {
+    color: white;
+}
+
+#login-boxCC .formCC .itemCC {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#login-boxCC .formCC .itemCC label {
+  color: white;
+  margin-bottom: 10px;
+}
+
+#login-boxCC .formCC .itemCC input {
+  width: 50%;
+  border: 0;
+  border-bottom: 5px solid white;
+  font-size: 18px;
+  background: #ffffff00;
+  color: white;
+  padding: 5px 10px;
+}
+
+
+    #login-boxCC .formCC .itemCC i {
+  color: white;
+  font-size: 18px;
+}
+
+#login-boxCC button {
+    border: 0; /* Cancelar borde del botón */
+    width: 150px; /* Establecer la longitud y el ancho apropiados del botón */
+    height: 30px;
+    margin-top: 18px; /* Establezca el ancho apropiado del marco exterior superior y aumente la distancia desde el cuadro de contraseña superior */
+    font-size: 18px; /* Modificar el tamaño del texto del botón */
+    color: white; /* Modificar el color del texto en el botón */
+    border-radius: 25px; /* Establecer los bordes izquierdo y derecho del botón en arcos */
+    background: -webkit-linear-gradient(orange, pink);
+    background: -moz-linear-gradient(orange, pink);
+    background: -o-linear-gradient(orange, pink);
+    background: linear-gradient(orange, pink);
+}
+
+
+
+ body {
+    background: url("../img/entornovirtual.jpg") center; /* Primero agregue la imagen de fondo */
+    background-size: 250% auto; /* Establecer el tamaño del fondo */
+    background-repeat: no-repeat; /* Establecer el fondo para que no se repita la visualización */
+}
+/*--------------------------------------------------------------
+# Footer
+--------------------------------------------------------------*/
+#footer {
+  background: #111;
+  padding: 30px 0;
+  color: #fff;
+}
+
+#footer .copyright {
+  text-align: center;
+}
+
+#footer .credits {
+  padding-top: 10px;
+  text-align: center;
+  font-size: 13px;
+  color: #ccc;
+}
+
+/*--------------------------------------------------------------
+# grafica
+--------------------------------------------------------------*/
+
+.chart-wrap {
+        --chart-width:420px;
+        --grid-color:#aaa;
+        --bar-color:#F16335;
+        --bar-thickness:40px;
+        --bar-rounded: 3px;
+        --bar-spacing:10px;
+ 
+        font-family:sans-serif;
+        width:var(--chart-width);
+    }
+ 
+    .chart-wrap .title{
+        font-weight:bold;
+        padding:1.8em 0;
+        text-align:center;
+        white-space:nowrap;
+    }
+ 
+    /* cuando definimos el gráfico en horizontal, lo giramos 90 grados */
+    .chart-wrap.horizontal .grid{
+        transform:rotate(-90deg);
+    }
+ 
+    .chart-wrap.horizontal .bar::after{
+        /* giramos las letras para horizontal*/
+        transform: rotate(45deg);
+        padding-top:0px;
+        display: block;
+    }
+ 
+    .chart-wrap .grid{
+        margin-left:450px;
+        position:center;
+        padding:5px 0 5px 0;
+        height:100%;
+        width:100%;
+        border-left:2px solid var(--grid-color);
+    }
+ 
+    /* posicionamos el % del gráfico*/
+    .chart-wrap .grid::before{
+        font-size:0.8em;
+        font-weight:bold;
+        content:'0%';
+        position:absolute;
+        left:-0.5em;
+        top:-1.5em;
+    }
+    .chart-wrap .grid::after{
+        font-size:0.8em;
+        font-weight:bold;
+        content:'100%';
+        position:absolute;
+        right:-1.5em;
+        top:-1.5em;
+    }
+ 
+    /* giramos las valores de 0% y 100% para horizontal */
+    .chart-wrap.horizontal .grid::before, .chart-wrap.horizontal .grid::after {
+        transform: rotate(90deg);
+    }
+ 
+    .chart-wrap .bar {
+        width: var(--bar-value);
+        height:var(--bar-thickness);
+        margin:var(--bar-spacing) 0;
+        background-color:var(--bar-color);
+        border-radius:0 var(--bar-rounded) var(--bar-rounded) 0;
+    }
+ 
+    .chart-wrap .bar:hover{
+        opacity:0.7;
+    }
+ 
+    .chart-wrap .bar::after{
+        content:attr(data-name);
+        margin-left:100%;
+        padding:10px;
+        display:inline-block;
+        white-space:nowrap;
+    }
+
+    /*Seccion progreso pacientes*/
+
+    .progress-bar-container {
+  display: flex;
+  align-items: center;
+  height: 30px;
+  width: 100%;
+  background-color: #f0f0f0;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.progress-bar-name {
+  padding: 0 10px;
+  font-size: 16px;
+  color: black;
+  font-weight: bold;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: #f0f0f0;
+  border-radius: 5px;
+  width: 100%;
+  position: relative;
+}
+
+.progress-bar .bar {
+  height: 100%;
+  background-color: #007bff;
+  border-radius: 5px;
+  width: 0;
+  transition: width 0.3s ease-in-out;
+}
+
+.progress-bar-percentage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: black;
+  font-size: 14px;
+}
+
